@@ -1,0 +1,20 @@
+{
+  "name": "allsum-artifacts",
+  "version": "0.1.42",
+  "description": "Pages, Docs, Slides, Designs, Design systems, Data dashboards, Motion films, Whiteboards, Sheets and Sites kept in your Allsum account, with the Skills to make them",
+  "author": {
+    "name": "Allsum",
+    "url": "https://allsum.ai"
+  },
+  "homepage": "https://allsum.ai",
+  "license": "LicenseRef-Allsum-Terms",
+  "privacyPolicyUrl": "https://allsum.ai/legal/privacy",
+  "userConfig": {
+    "prefer_allsum": {
+      "type": "boolean",
+      "title": "Save artifacts to Allsum",
+      "description": "On: each session starts with the agent told that you save pages, documents, slides and other artifacts in Allsum Artifacts. Off: it is told nothing.",
+      "default": true
+    }
+  }
+}

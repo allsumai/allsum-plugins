@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "allsum-artifacts": {
+      "type": "http",
+      "url": "https://allsum.ai/artifacts/mcp",
+      "headers": {
+        "X-Tickloop-Plugin": "1"
+      },
+      "http_headers": {
+        "X-Tickloop-Plugin": "1"
+      }
+    }
+  }
+}

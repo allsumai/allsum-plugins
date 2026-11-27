@@ -1,0 +1,20 @@
+{
+  "name": "allsum-artifacts",
+  "version": "0.1.42",
+  "description": "Pages, Docs, Slides, Designs, Design systems, Data dashboards, Motion films, Whiteboards, Sheets and Sites kept in your Allsum account, with the Skills to make them",
+  "keywords": [
+    "pi-package"
+  ],
+  "homepage": "https://allsum.ai",
+  "license": "LicenseRef-Allsum-Terms",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./pi/allsum-artifacts.js",
+      "./pi/prefer-allsum.js"
+    ],
+    "skills": [
+      "./plugins/allsum-artifacts/skills"
+    ]
+  }
+}

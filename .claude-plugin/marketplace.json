@@ -1,0 +1,15 @@
+{
+  "name": "allsumai",
+  "owner": {
+    "name": "Allsum",
+    "email": "contact@allsum.ai"
+  },
+  "description": "Plugins from Allsum",
+  "plugins": [
+    {
+      "name": "allsum-artifacts",
+      "source": "./plugins/allsum-artifacts",
+      "description": "Pages, Docs, Slides, Designs, Design systems, Data dashboards, Motion films, Whiteboards, Sheets and Sites kept in your Allsum account, with the Skills to make them"
+    }
+  ]
+}
